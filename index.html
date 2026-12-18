@@ -52,11 +52,38 @@ footer{border-top:3px solid #1479ff;padding:28px 0 96px;text-align:center;color:
 .sticky{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px;background:rgba(5,7,13,.97);border-top:2px solid #1479ff}
 .sticky a{flex:1;text-align:center;padding:15px 6px;border-radius:12px;font-weight:900;background:#1479ff}
 .sticky a:last-child{background:#fff;color:#05070d}
+html{scroll-padding-top:92px}
+.header-actions{display:flex;align-items:center;gap:10px}
+.menu-wrap{position:relative}
+.menu-button{display:flex;align-items:center;gap:8px;padding:12px 16px;border:2px solid #2f9bff;border-radius:999px;background:#0b1220;color:#fff;font-size:16px;line-height:1}
+.menu-button:hover,.menu-button[aria-expanded="true"]{background:#1479ff}
+.menu-button:focus-visible,.menu-dropdown a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.menu-dropdown{position:absolute;top:calc(100% + 10px);right:0;width:min(280px,calc(100vw - 36px));padding:8px;background:#0b1220;border:2px solid #1479ff;border-radius:16px;box-shadow:0 18px 45px rgba(0,0,0,.65);z-index:30}
+.menu-dropdown[hidden]{display:none}
+.menu-dropdown a{display:flex;align-items:center;justify-content:space-between;padding:14px 15px;border-radius:10px;font-size:17px;font-weight:900}
+.menu-dropdown a:hover,.menu-dropdown a:focus-visible{background:#1479ff}
+.menu-dropdown a+a{border-top:1px solid #1c3d6e}
+@media(max-width:640px){.logo>div{display:none}.logo img{height:48px}.call{padding:12px 13px}.menu-button{padding:12px 14px}}
 @media(min-width:760px){.sticky{display:none}footer{padding-bottom:28px}}
 </style></head><body>
 <header><div class="wrap hbar">
 <div class="logo"><img src="logo-web.jpg" alt="Cascade Auto Trader logo"><div>CASCADE <span>AUTO TRADER</span><small>BUY • SELL • TRADE</small></div></div>
+<div class="header-actions">
 <a class="call" href="tel:+15412322066">📞 (541) 232-2066</a>
+<div class="menu-wrap">
+<button class="menu-button" id="menuButton" type="button" aria-label="Open menu" aria-haspopup="true" aria-expanded="false" aria-controls="menuDropdown">☰ Menu</button>
+<nav class="menu-dropdown" id="menuDropdown" aria-label="Cascade Auto Trader menu" hidden>
+<a href="#cars">🚗 Cars <span aria-hidden="true">›</span></a>
+<a href="#trucks">🛻 Trucks <span aria-hidden="true">›</span></a>
+<a href="#motorcycles">🏍️ Motorcycles <span aria-hidden="true">›</span></a>
+<a href="#trailers">🚛 Trailers <span aria-hidden="true">›</span></a>
+<a href="#listings">📋 Listings <span aria-hidden="true">›</span></a>
+<a href="#k1500-listing">🔥 Current Sales <span aria-hidden="true">›</span></a>
+<a href="#trade">🔁 Sell / Trade <span aria-hidden="true">›</span></a>
+<a href="#contact">📞 Contact <span aria-hidden="true">›</span></a>
+</nav>
+</div>
+</div>
 </div></header>
 <div class="install">📲 Put Cascade Auto on your home screen — tap Share, then Add to Home Screen.</div>
 
@@ -193,7 +220,7 @@ footer{border-top:3px solid #1479ff;padding:28px 0 96px;text-align:center;color:
 <p class="note">Opens your text app — nothing is sent until you hit send. Photos help: attach them in the text.</p>
 </form></div></section>
 
-<footer><div class="wrap">
+<footer id="contact"><div class="wrap">
 <img class="footer-logo" src="logo-web.jpg" alt="Cascade Auto Trader logo" loading="lazy">
 <strong style="color:#fff;font-size:20px">CASCADE AUTO TRADER</strong><br>
 Buy • Sell • Trade Cars, Trucks, Motorcycles &amp; Trailers<br>
@@ -209,6 +236,12 @@ Buy • Sell • Trade Cars, Trucks, Motorcycles &amp; Trailers<br>
 </div>
 
 <script>
+var menuButton=document.getElementById('menuButton'),menuDropdown=document.getElementById('menuDropdown');
+function setMenu(open){menuDropdown.hidden=!open;menuButton.setAttribute('aria-expanded',String(open));menuButton.setAttribute('aria-label',open?'Close menu':'Open menu');}
+menuButton.addEventListener('click',function(e){e.stopPropagation();setMenu(menuDropdown.hidden);});
+menuDropdown.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false);});
+document.addEventListener('click',function(e){if(!e.target.closest('.menu-wrap'))setMenu(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menuDropdown.hidden){setMenu(false);menuButton.focus();}});
 document.getElementById('tradeForm').addEventListener('submit',function(e){
 e.preventDefault();var f=new FormData(this);
 var lines=['Hey William, Cascade Auto Trader — '+f.get('want')+'.'];
