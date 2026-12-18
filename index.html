@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cascade Auto Trader — Buy • Sell • Trade Cars, Trucks, Motorcycles & Trailers</title>
+<meta name="description" content="Cascade Auto Trader. 1997 Chevrolet K1500 $2,000 OBO/trade. Buy, sell and trade cars and trucks in Sweet Home, Albany, Lebanon, Brownsville and Corvallis, Oregon. Call or text (541) 232-2066.">
+<meta name="theme-color" content="#05070d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Cascade Auto">
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:Arial,Helvetica,sans-serif;background:#05070d;color:#fff}
+a{color:inherit;text-decoration:none}.wrap{max-width:1080px;margin:auto;padding:0 18px}
+header{position:sticky;top:0;background:rgba(5,7,13,.96);border-bottom:3px solid #1479ff;z-index:9}
+.hbar{display:flex;justify-content:space-between;align-items:center;padding:12px 0;gap:10px}
+.logo{font-weight:900;font-style:italic;font-size:24px;letter-spacing:.5px}.logo span{color:#2f9bff}
+.logo small{display:block;font-size:11px;letter-spacing:3px;color:#9fd0ff;font-style:normal}
+.call{background:#1479ff;padding:12px 16px;border-radius:999px;font-weight:900;white-space:nowrap}
+.hero{padding:56px 0 42px;text-align:center;background:radial-gradient(700px 320px at 50% 0,#0b3d91 0,transparent 65%)}
+.badge{display:inline-block;border:1px solid #2f9bff;color:#9fd0ff;border-radius:999px;padding:7px 14px;font-weight:700;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(42px,9vw,82px);font-style:italic;font-weight:900;line-height:.95;margin:18px 0 8px}
+h1 span{color:#2f9bff}.sub{font-size:clamp(20px,4.5vw,30px);font-weight:900;letter-spacing:0;line-height:1.2;max-width:820px;margin:auto}
+.towns{color:#cfe8ff;margin:16px 0 26px;font-size:17px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{padding:16px 24px;border-radius:14px;font-weight:900;font-size:18px;background:#1479ff}
+.btn.alt{background:#fff;color:#05070d}.btn.ghost{background:transparent;border:2px solid #2f9bff;color:#9fd0ff}
+section{padding:42px 0}h2{font-size:34px;font-style:italic;font-weight:900;margin-bottom:8px}h2 span{color:#2f9bff}
+.lead{color:#cfe8ff;margin-bottom:22px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:#0b1220;border:1px solid #1c3d6e;border-top:4px solid #1479ff;border-radius:16px;padding:22px}
+.card h3{font-size:22px;margin-bottom:8px}.card p{color:#cfe8ff;line-height:1.5}
+.card .btn{display:inline-block;margin-top:16px;padding:12px 18px;font-size:16px}
+.listing{background:#0b1220;border:2px dashed #1c3d6e;border-radius:16px;padding:34px 22px;text-align:center}
+.catnav{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}.catnav a{border:2px solid #2f9bff;color:#9fd0ff;padding:12px 18px;border-radius:999px;font-weight:900}.cat .listing{padding:26px 18px;margin-top:14px}.cat .btns{justify-content:flex-start;margin-top:16px}
+.gallery{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.gallery img,.gallery video{flex:0 0 86%;max-width:560px;height:420px;object-fit:cover;border-radius:14px;scroll-snap-align:start;background:#000}.price{font-size:34px;font-weight:900;color:#2f9bff}.specs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.specs span{border:1px solid #2a4d82;border-radius:999px;padding:8px 12px;color:#cfe8ff}.vehicle{text-align:left;border-style:solid}.vehicle h3{font-size:28px}.install{background:#0b3d91;text-align:center;padding:14px 18px;font-weight:800}.listing .big{font-size:26px;font-weight:900;margin-bottom:8px}.listing p{color:#cfe8ff;line-height:1.5}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.step{background:#0b1220;border-radius:16px;padding:20px;border:1px solid #1c3d6e}
+.step b{color:#2f9bff;font-size:30px}.step p{color:#cfe8ff;margin-top:6px;line-height:1.5}
+form{background:#0b1220;border:1px solid #1c3d6e;border-radius:16px;padding:22px;display:grid;gap:12px}
+label{font-weight:800}input,select,textarea{width:100%;padding:14px;border-radius:10px;border:1px solid #2a4d82;background:#05070d;color:#fff;font-size:16px}
+button{padding:16px;border:0;border-radius:12px;background:#1479ff;color:#fff;font-weight:900;font-size:18px;cursor:pointer}
+.note{color:#9fd0ff;font-size:14px}
+footer{border-top:3px solid #1479ff;padding:28px 0 96px;text-align:center;color:#cfe8ff;line-height:1.7}
+.sticky{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px;background:rgba(5,7,13,.97);border-top:2px solid #1479ff}
+.sticky a{flex:1;text-align:center;padding:15px 6px;border-radius:12px;font-weight:900;background:#1479ff}
+.sticky a:last-child{background:#fff;color:#05070d}
+@media(min-width:760px){.sticky{display:none}footer{padding-bottom:28px}}
+</style></head><body>
+<header><div class="wrap hbar">
+<div class="logo">CASCADE <span>AUTO TRADER</span><small>BUY • SELL • TRADE</small></div>
+<a class="call" href="tel:+15412322066">📞 (541) 232-2066</a>
+</div></header>
+<div class="install">📲 Put Cascade Auto on your home screen — tap Share, then Add to Home Screen.</div>
+
+<div class="hero"><div class="wrap">
+<div class="badge">WE BUY CARS, TRUCKS, MOTORCYCLES &amp; TRAILERS</div>
+<h1>CASCADE<br><span>AUTO TRADER</span></h1>
+<div class="sub">Can’t sell it? We’ll get it off your property.</div>
+<p class="towns"><strong style="color:#fff">Sell or trade.</strong> Send photos + details, get an offer or trade deal.<br>📍 Sweet Home • Albany • Lebanon • Brownsville • Corvallis</p>
+<div class="btns">
+<a class="btn" href="sms:+15412322066?&body=Hey%20William%2C%20I%20want%20to%20sell%2Ftrade%20my%20vehicle.%20Sending%20photos%20and%20details%3A">📸 Text Photos — Get Offer</a>
+<a class="btn alt" href="#trade">Sell / Trade Form</a>
+<a class="btn ghost" href="#listings">See Listings</a>
+</div></div></div>
+
+<section><div class="wrap">
+<h2>Sell or trade <span>yours</span></h2>
+<p class="lead">Cascade buys cars, trucks, motorcycles and trailers and takes trades. Send photos and details, get a straight offer — cash or trade toward something else.</p>
+<div class="grid">
+<div class="card"><h3>💵 Sell Yours</h3><p>Got a car, truck, motorcycle or trailer to get rid of? Text photos, year, miles, title and what's wrong with it. Get a real cash offer, fast.</p><a class="btn" href="sms:+15412322066?&body=Hey%20William%2C%20I%20want%20to%20sell%20my%20vehicle.%20Sending%20photos%3A">📸 Text Photos — Get Offer</a></div>
+<div class="card"><h3>🔁 Trade Yours</h3><p>Trade what you got toward what you want — straight trade, trade plus cash, or cash your way. Tell us both sides.</p><a class="btn" href="#trade">Start a Trade</a></div>
+<div class="card"><h3>🚗 Buy</h3><p>Looking for your next ride? Check listings below, or text what you're hunting for and your budget.</p><a class="btn" href="#listings">Browse Listings</a></div>
+</div></div></section>
+
+<section><div class="wrap"><h2>Browse by <span>category</span></h2><p class="lead">Cars, trucks, motorcycles and trailers — sell yours, trade yours, or see what's listed.</p><div class="catnav"><a href="#cars">🚗 Cars</a><a href="#trucks">🛻 Trucks</a><a href="#motorcycles">🏍️ Motorcycles</a><a href="#trailers">🚛 Trailers</a></div>
+</div></section>
+
+<section id="cars" class="cat"><div class="wrap">
+<h2>🚗 Cars <span>sell / trade</span></h2>
+<p class="lead">Sell or trade your car — running or needing work. Text photos, year, miles, title and what's wrong with it. Get a cash offer or a trade deal.</p>
+<div class="btns">
+<a class="btn" href="sms:+15412322066?&amp;body=Hey%20William%2C%20I%20want%20to%20sell%2Ftrade%20my%20car.%20Sending%20photos%20and%20details%3A">📸 Sell / Trade My Car</a>
+<a class="btn alt" href="#trade">Sell / Trade Form</a>
+</div>
+<div class="listing"><div class="big">🚗 Cars listings coming soon</div>
+<p>No cars listed yet. Want first shot at what's coming in? Call or text and tell us what you're hunting for.</p>
+<div class="btns"><a class="btn ghost" href="sms:+15412322066?&amp;body=Hey%20William%2C%20what%20cars%20you%20got%20coming%20in%3F">Text Me First</a></div>
+</div></div></section>
+
+<section id="trucks" class="cat"><div class="wrap">
+<h2>🛻 Trucks <span>sell / trade</span></h2>
+<p class="lead">Sell or trade your truck — work trucks, lifted trucks, beaters and clean rigs. Text photos, year, miles, title and what's wrong with it. Get a cash offer or a trade deal.</p>
+<div class="btns">
+<a class="btn" href="sms:+15412322066?&amp;body=Hey%20William%2C%20I%20want%20to%20sell%2Ftrade%20my%20truck.%20Sending%20photos%20and%20details%3A">📸 Sell / Trade My Truck</a>
+<a class="btn alt" href="#trade">Sell / Trade Form</a>
+</div>
+<article class="listing vehicle" id="k1500">
+<div class="gallery" aria-label="1997 Chevrolet K1500 photos and video">
+<img src="listings/k1500/k1500-1.jpg" alt="1997 Chevrolet K1500 front">
+<img src="listings/k1500/k1500-2.jpg" alt="1997 Chevrolet K1500 rear side" loading="lazy">
+<img src="listings/k1500/k1500-3.jpg" alt="1997 Chevrolet K1500 rear three-quarter" loading="lazy">
+<img src="listings/k1500/k1500-4.jpg" alt="1997 Chevrolet K1500 rear" loading="lazy">
+<img src="listings/k1500/k1500-5.jpg" alt="1997 Chevrolet K1500 interior" loading="lazy">
+<video controls playsinline preload="metadata" poster="listings/k1500/k1500-1.jpg"><source src="listings/k1500/k1500.mp4" type="video/mp4"></video>
+</div>
+<p class="note">Swipe for photos + video →</p>
+<h3>1997 Chevrolet K1500</h3>
+<div class="price">$2,000 OBO / trade</div>
+<div class="specs"><span>5.7 Vortec (350) V8</span><span>136k miles</span><span>Bad head gasket</span><span>Needs interior work</span><span>Head gaskets need replaced</span></div>
+<p>Project truck priced to move. Bring a trade or cash offer.</p>
+<div class="btns" style="justify-content:flex-start;margin-top:18px">
+<a class="btn" href="sms:+15412322066?&amp;body=Hey%20William%2C%20I%27m%20interested%20in%20the%201997%20Chevy%20K1500%20for%20%242%2C000%20OBO%20%2F%20trade.">💬 Text About This Truck</a>
+<a class="btn alt" href="tel:+15412322066">📞 Call William</a>
+</div></article></div></section>
+
+<section id="motorcycles" class="cat"><div class="wrap">
+<h2>🏍️ Motorcycles <span>sell / trade</span></h2>
+<p class="lead">Sell or trade your motorcycle. Text photos, year, miles, title and what's wrong with it. Get a cash offer or a trade deal.</p>
+<div class="btns">
+<a class="btn" href="sms:+15412322066?&amp;body=Hey%20William%2C%20I%20want%20to%20sell%2Ftrade%20my%20motorcycle.%20Sending%20photos%20and%20details%3A">📸 Sell / Trade My Motorcycle</a>
+<a class="btn alt" href="#trade">Sell / Trade Form</a>
+</div>
+<div class="listing"><div class="big">🏍️ Motorcycles listings coming soon</div>
+<p>No motorcycles listed yet. Want first shot at what's coming in? Call or text and tell us what you're hunting for.</p>
+<div class="btns"><a class="btn ghost" href="sms:+15412322066?&amp;body=Hey%20William%2C%20what%20motorcycles%20you%20got%20coming%20in%3F">Text Me First</a></div>
+</div></div></section>
+
+<section id="trailers" class="cat"><div class="wrap">
+<h2>🚛 Trailers <span>sell / trade</span></h2>
+<p class="lead">Sell or trade your trailer — utility, flatbed, enclosed, car hauler and more. Text photos, size, title and condition. Get a cash offer or a trade deal.</p>
+<div class="btns">
+<a class="btn" href="sms:+15412322066?&amp;body=Hey%20William%2C%20I%20want%20to%20sell%2Ftrade%20my%20trailer.%20Sending%20photos%20and%20details%3A">📸 Sell / Trade My Trailer</a>
+<a class="btn alt" href="#trade">Sell / Trade Form</a>
+</div>
+<div class="listing"><div class="big">🚛 Trailers listings coming soon</div>
+<p>No trailers listed yet. Want first shot at what's coming in? Call or text and tell us what you're hunting for.</p>
+<div class="btns"><a class="btn ghost" href="sms:+15412322066?&amp;body=Hey%20William%2C%20what%20trailers%20you%20got%20coming%20in%3F">Text Me First</a></div>
+</div></div></section>
+
+<section id="listings"><div class="wrap">
+<h2>Current <span>listings</span></h2>
+<p class="lead">Fresh inventory gets added here. Don't see what you want? Call — stuff moves before it ever gets posted.</p>
+<article class="listing vehicle" id="k1500-listing">
+<div class="gallery" aria-label="1997 Chevrolet K1500 photos and video">
+<img src="listings/k1500/k1500-1.jpg" alt="1997 Chevrolet K1500 front">
+<img src="listings/k1500/k1500-2.jpg" alt="1997 Chevrolet K1500 rear side" loading="lazy">
+<img src="listings/k1500/k1500-3.jpg" alt="1997 Chevrolet K1500 rear three-quarter" loading="lazy">
+<img src="listings/k1500/k1500-4.jpg" alt="1997 Chevrolet K1500 rear" loading="lazy">
+<img src="listings/k1500/k1500-5.jpg" alt="1997 Chevrolet K1500 interior" loading="lazy">
+<video controls playsinline preload="metadata" poster="listings/k1500/k1500-1.jpg"><source src="listings/k1500/k1500.mp4" type="video/mp4"></video>
+</div>
+<p class="note">Swipe for photos + video →</p>
+<h3>1997 Chevrolet K1500</h3>
+<div class="price">$2,000 OBO / trade</div>
+<div class="specs"><span>5.7 Vortec (350) V8</span><span>136k miles</span><span>Bad head gasket</span><span>Needs interior work</span><span>Head gaskets need replaced</span></div>
+<p>Project truck priced to move. Bring a trade or cash offer.</p>
+<div class="btns" style="justify-content:flex-start;margin-top:18px">
+<a class="btn" href="sms:+15412322066?&amp;body=Hey%20William%2C%20I%27m%20interested%20in%20the%201997%20Chevy%20K1500%20for%20%242%2C000%20OBO%20%2F%20trade.">💬 Text About This Truck</a>
+<a class="btn alt" href="tel:+15412322066">📞 Call William</a>
+</div></article></div></section>
+
+<section><div class="wrap">
+<h2>How it <span>works</span></h2>
+<div class="steps">
+<div class="step"><b>1</b><p><strong>Send photos.</strong> Text pictures of your rig — all sides, inside, dash showing miles, and anything broken.</p></div>
+<div class="step"><b>2</b><p><strong>Tell the truth.</strong> Year, miles, title status, and what's wrong with it. Straight up gets you a straight offer.</p></div>
+<div class="step"><b>3</b><p><strong>Get your offer.</strong> Cash offer, trade deal, or trade plus cash. Like it? We meet local and get it done.</p></div>
+</div></div></section>
+
+<section id="trade"><div class="wrap">
+<h2>Sell or <span>trade yours</span></h2>
+<p class="lead">Fill this out and it opens a text to William with everything filled in. Hit send, then attach your photos in that same text.</p>
+<form id="tradeForm">
+<label>Your name<input name="name" autocomplete="name" placeholder="Name"></label>
+<label>I want to
+<select name="want"><option>Sell my car</option><option>Trade my car</option><option>Sell my truck</option><option>Trade my truck</option><option>Sell my motorcycle</option><option>Trade my motorcycle</option><option>Sell my trailer</option><option>Trade my trailer</option><option>Buy a car/truck/motorcycle/trailer</option></select></label>
+<label>What you got (year / make / model)<input name="vehicle" placeholder="e.g. 2008 Silverado, Harley, 5x10 utility trailer"></label>
+<label>Miles<input name="miles" inputmode="numeric" placeholder="e.g. 180,000"></label>
+<label>Title
+<select name="title"><option>Clean title in hand</option><option>Title coming / lien</option><option>No title</option><option>Not sure</option></select></label>
+<label>Town
+<select name="town"><option>Sweet Home</option><option>Albany</option><option>Lebanon</option><option>Brownsville</option><option>Corvallis</option><option>Other</option></select></label>
+<label>Anything else<textarea name="notes" rows="3" placeholder="What it needs, what you're looking for, price you're thinking…"></textarea></label>
+<button type="submit">📲 Text This + Photos — Get My Offer</button>
+<p class="note">Opens your text app — nothing is sent until you hit send. Photos help: attach them in the text.</p>
+</form></div></section>
+
+<footer><div class="wrap">
+<strong style="color:#fff;font-size:20px">CASCADE AUTO TRADER</strong><br>
+Buy • Sell • Trade Cars, Trucks, Motorcycles &amp; Trailers<br>
+📍 Sweet Home • Albany • Lebanon • Brownsville • Corvallis, Oregon<br>
+<a href="tel:+15412322066" style="color:#2f9bff;font-weight:900;font-size:20px">📞 Call or text (541) 232-2066</a><br>
+— William<br><a href="https://cascadehauling541-del.github.io/cascade-hauling-removal/hub.html" style="color:#2f9bff;font-weight:900">Need hauling? Cascade Hauling &amp; Removal →</a>
+</div></footer>
+
+<div class="sticky">
+<a href="tel:+15412322066">📞 Call</a>
+<a href="sms:+15412322066">💬 Text</a>
+<a href="#trade">🔁 Trade</a>
+</div>
+
+<script>
+document.getElementById('tradeForm').addEventListener('submit',function(e){
+e.preventDefault();var f=new FormData(this);
+var lines=['Hey William, Cascade Auto Trader — '+f.get('want')+'.'];
+if(f.get('name'))lines.push('Name: '+f.get('name'));
+if(f.get('vehicle'))lines.push('Vehicle: '+f.get('vehicle'));
+if(f.get('miles'))lines.push('Miles: '+f.get('miles'));
+lines.push('Title: '+f.get('title'));lines.push('Town: '+f.get('town'));
+if(f.get('notes'))lines.push(f.get('notes'));
+location.href='sms:+15412322066?&body='+encodeURIComponent(lines.join('\n'));
+});
+if('serviceWorker' in navigator && location.protocol.startsWith('http')){navigator.serviceWorker.register('sw.js').catch(function(){});}
+var deferred;addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferred=e;
+var b=document.createElement('button');b.textContent='📲 Install Cascade Auto app';
+b.style.cssText='position:fixed;right:12px;bottom:84px;z-index:20;padding:14px 18px;border-radius:999px;background:#1479ff;color:#fff;font-weight:900;border:2px solid #fff';
+b.onclick=function(){b.remove();deferred.prompt();};document.body.appendChild(b);});
+</script></body></html>
