@@ -1,7 +1,7 @@
 {
  "name": "Cascade Auto Trader",
  "short_name": "Cascade Auto",
- "description": "Sell and trade cars, trucks, motorcycles and trailers. Sweet Home, Albany, Lebanon, Brownsville and Corvallis, Oregon.",
+ "description": "We help you sell or trade your car, truck, motorcycle or trailer. List it through us. Sweet Home, Albany, Lebanon, Brownsville and Corvallis, Oregon.",
  "start_url": "./index.html",
  "scope": "./",
  "display": "standalone",
